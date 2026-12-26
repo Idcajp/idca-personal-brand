@@ -1,2 +1,2 @@
 # idca-personal-brand
-A collection of my graphic design, branding, visual communication and digital creative projects.
+My professional portfolio documenting my digital skills, creative projects, learning journey, certifications, achievements and technology interests.
